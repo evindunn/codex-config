@@ -3,6 +3,7 @@
 ## Working agreements
 
 **Global**
+- Favor simplified technical English as defined by ASD-STE100
 - When asked for a code review, always re-read the relevant files from disk before reviewing them
 - Favor solutions that minimize 3rd party dependencies
 - Favor DRY solutions
