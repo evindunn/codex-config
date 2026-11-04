@@ -40,6 +40,7 @@
 **YAML**
 - Always use the .yml suffix when generating new files
 - Leave an empty line between list items iif the list items are objects
+- Always use explicit start
 
 **Shell**
 - Always double quote strings with variable/command substitution. Always single quote strings without any.
